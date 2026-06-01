@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# Local credentials and machine-specific config
+.env
+.env.*
+!.env.example
+.hf_home
+.cache/
+
+# Generated benchmark outputs
+outputs/
+logs/
+*.log
+
+# Model/checkpoint/cache artifacts
+models/
+checkpoints/
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.bin
+*.onnx
+*.gguf
+*.engine
+*.npz
+
+# Generated media artifacts
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# Local scratch artifacts
+/0
+/60
+/100
+/ignored
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+*.swp
